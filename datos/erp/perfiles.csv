@@ -1,0 +1,4 @@
+id_actor,nombre,rol,id_cliente,regiones
+A-17,Laura Méndez,agente,,Norte
+A-28,Diego Ríos,agente,,Sur
+V-001,Farmacia del Valle,cliente,C-001,

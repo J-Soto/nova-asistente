@@ -1,0 +1,4 @@
+id_cliente,razon_social,region,tipo_contrato
+C-001,Farmacia del Valle,Norte,especial
+C-002,Clínica Sierra,Norte,especial
+C-003,Hospital Costa,Sur,general

@@ -1,0 +1,131 @@
+{
+  "fuente_sha256": "d43b1f876c66bded32578fcf7c7ed14dadf7225e86dab65a9a49c52496456e87",
+  "documentos": [
+    {
+      "id": "FT-001",
+      "tipo": "ficha",
+      "titulo": "Ficha técnica · Guantes de nitrilo talla M",
+      "sku": "INS-001",
+      "cliente": null,
+      "version": 1,
+      "audiencia": "todos",
+      "vigente_desde": null,
+      "cadena_frio": false,
+      "paginas": 1,
+      "pdf": "ft-001.pdf",
+      "original": "ft-001.pdf",
+      "huellas": {
+        "pdf": "3f72d8b1f655fb5916cca3a1965871d15db7c880d9ccb1c322ab83dcf7458f58",
+        "original": "3f72d8b1f655fb5916cca3a1965871d15db7c880d9ccb1c322ab83dcf7458f58"
+      }
+    },
+    {
+      "id": "FT-002",
+      "tipo": "ficha",
+      "titulo": "Ficha técnica · Solución tampón refrigerada 500 ml",
+      "sku": "INS-002",
+      "cliente": null,
+      "version": 1,
+      "audiencia": "todos",
+      "vigente_desde": null,
+      "cadena_frio": true,
+      "paginas": 2,
+      "pdf": "ft-002.pdf",
+      "original": "ft-002.pdf",
+      "huellas": {
+        "pdf": "6de9439ff4f1e40d89b142ba0600817cf53b54925d26b46ae950a698004909b1",
+        "original": "6de9439ff4f1e40d89b142ba0600817cf53b54925d26b46ae950a698004909b1"
+      }
+    },
+    {
+      "id": "FT-003",
+      "tipo": "ficha",
+      "titulo": "Ficha técnica · Jeringa de 5 ml",
+      "sku": "INS-003",
+      "cliente": null,
+      "version": 1,
+      "audiencia": "todos",
+      "vigente_desde": null,
+      "cadena_frio": false,
+      "paginas": 1,
+      "pdf": "ft-003.pdf",
+      "original": "ft-003.pdf",
+      "huellas": {
+        "pdf": "fba4ec03c4070352d51f06a04b1d10eed6a96c1c774b764683b040ba7fc0f061",
+        "original": "fba4ec03c4070352d51f06a04b1d10eed6a96c1c774b764683b040ba7fc0f061"
+      }
+    },
+    {
+      "id": "POL-DEV",
+      "tipo": "politica",
+      "titulo": "Política de devoluciones",
+      "sku": null,
+      "cliente": null,
+      "version": 3,
+      "audiencia": "agentes",
+      "vigente_desde": null,
+      "cadena_frio": false,
+      "paginas": 1,
+      "pdf": "pol-dev.pdf",
+      "original": "pol-dev.docx",
+      "huellas": {
+        "pdf": "2d43973d6200fb13812ef87ae2fb0f8b654dfcd93fe7e8ed71559b20d61d8a40",
+        "original": "02b65306ebe39a08461aa06d10982630dbdefb55075bd496aaa3e34327e3ce99"
+      }
+    },
+    {
+      "id": "POL-GAR",
+      "tipo": "politica",
+      "titulo": "Política de garantía",
+      "sku": null,
+      "cliente": null,
+      "version": 2,
+      "audiencia": "agentes",
+      "vigente_desde": null,
+      "cadena_frio": false,
+      "paginas": 1,
+      "pdf": "pol-gar.pdf",
+      "original": "pol-gar.docx",
+      "huellas": {
+        "pdf": "ae2a17f36e93362cd12cf735a7dc2c37444c51c383757f5fd62391b6af2bc2ab",
+        "original": "a1971e2760e57282570328f628706e7e1fd8f616a3cb569370b71dee2f394060"
+      }
+    },
+    {
+      "id": "CT-001",
+      "tipo": "contrato",
+      "titulo": "Contrato de suministro · Farmacia del Valle",
+      "sku": null,
+      "cliente": "C-001",
+      "version": 1,
+      "audiencia": "agentes",
+      "vigente_desde": "2026-01-01",
+      "cadena_frio": false,
+      "paginas": 3,
+      "pdf": "ct-001.pdf",
+      "original": "ct-001.pdf",
+      "huellas": {
+        "pdf": "63c96cd6d76519a9a4d53d8d3eeaa212ad9f374ac51e1b95bc1754af957b73c2",
+        "original": "63c96cd6d76519a9a4d53d8d3eeaa212ad9f374ac51e1b95bc1754af957b73c2"
+      }
+    },
+    {
+      "id": "CT-002",
+      "tipo": "contrato",
+      "titulo": "Contrato de suministro · Clínica Sierra",
+      "sku": null,
+      "cliente": "C-002",
+      "version": 1,
+      "audiencia": "agentes",
+      "vigente_desde": "2026-01-01",
+      "cadena_frio": false,
+      "paginas": 3,
+      "pdf": "ct-002.pdf",
+      "original": "ct-002.pdf",
+      "huellas": {
+        "pdf": "98fe9570b5b79e090cc3cc18b5c2befe428546a27305fd6a185342d37850a10a",
+        "original": "98fe9570b5b79e090cc3cc18b5c2befe428546a27305fd6a185342d37850a10a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+sku,nombre,categoria,existencia_por_sucursal,cadena_frio
+INS-001,Guantes de nitrilo talla M caja de 100,insumo,"Monterrey:120;Saltillo:70;Mérida:45",false
+INS-002,Solución tampón refrigerada 500 ml,cadena_frio,"Monterrey:12;Saltillo:8;Mérida:6",true
+INS-003,Jeringa de 5 ml caja de 100,insumo,"Monterrey:80;Saltillo:50;Mérida:35",false

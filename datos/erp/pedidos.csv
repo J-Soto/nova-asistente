@@ -1,0 +1,7 @@
+id_pedido,id_cliente,dias,estatus,dias_estimados,dias_entrega,monto,sku
+P-1001,C-001,-46,entregado,-41,-40,18400.00,INS-001
+P-1002,C-001,-3,en ruta,1,,275.40,INS-003
+P-1003,C-002,-2,surtido,2,,1320.00,INS-002
+P-1004,C-003,-20,entregado,-15,-15,95.75,INS-001
+P-1005,C-002,-9,cancelado,,,48.20,INS-003
+P-1006,C-001,0,registrado,5,,518.35,INS-002
